@@ -699,13 +699,13 @@ a.tile:hover{transform:none;border-color:var(--gold);color:var(--navy)}
   .site-header:not(:has([data-menu-toggle])) .nav-actions{right:20px}
   .brand{font-size:14px}
   .brand-mark{width:32px;height:32px}
-  .hero{padding:20px 0 26px}
+  .hero{padding:16px 0 12px}
   .hero h1{font-size:42px}
   .hero .role{font-size:16px;line-height:1.55}
   .hero .hero-summary{font-size:15px!important}
   .hero .cta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
   .hero .cta .btn{width:100%;min-width:0;justify-content:center;padding-inline:10px;font-size:12px}
-  .portrait{width:min(100%,190px);aspect-ratio:1}
+  .portrait{width:min(100%,170px);aspect-ratio:1}
   .fact-list>div{grid-template-columns:1fr;gap:3px;padding:12px 0}
   .about-links{font-size:14px}
   .exp-card{padding-left:24px}
@@ -734,9 +734,16 @@ a.tile:hover{transform:none;border-color:var(--gold);color:var(--navy)}
   .site-footer:has(> .container > p){padding:22px 0}
 }
 @media (max-width:380px){
+  .hero{padding:10px 0 0}
+  .hero-grid{gap:8px}
+  .hero h1{margin-bottom:8px;font-size:38px}
+  .hero .role{font-size:14px;line-height:1.4}
+  .hero .hero-summary{font-size:14px!important;line-height:1.45!important}
+  .hero .tagline{margin-top:4px;font-size:14px;line-height:1.4}
+  .hero .cta{margin-top:8px}
   .hero .cta{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
-  .hero .cta .btn{padding-inline:4px;font-size:10px}
-  .portrait{width:min(100%,160px)}
+  .hero .cta .btn{min-height:40px;padding-inline:4px;font-size:10px}
+  .portrait{width:min(100%,120px)}
   .footer-grid{grid-template-columns:1fr}
   .footer-brand{grid-column:auto}
 }
